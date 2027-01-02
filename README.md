@@ -2,13 +2,16 @@
 
 > Labeled corpus of AI-generated and human Reddit comments for LLM detection and social-media authenticity benchmarks — ZSTD Parquet.
 
-[![Rows](https://img.shields.io/badge/rows-30,908-blue)](#dataset-files)
+[![Rows](https://img.shields.io/badge/rows-21,077-blue)](#dataset-files)
 [![Format](https://img.shields.io/badge/format-Parquet%20%2B%20CSV-brightgreen)](#quick-start)
 [![Updated](https://img.shields.io/badge/updated-2026-12-16-orange)](#dataset-files)
 
+
+> **Data Integrity Fix (2027-01-03 UTC)**: Rebuilt Parquet release, `data/sample_1k.csv`, and `data/schema.json` directly from upstream `kishanvavdara/synthetic-subreddit-comments` using strict RFC-4180 multiline CSV parsing (`21,077` rows × `7` columns, 0 column drift, 0 overflow `columnXX` fields). Note: all `21,077` rows have `synthetic=1` (generated across 8 LLMs for subreddit rule-compliance classification where `label` is `0`/`1`).
+
 ## Highlights
 
-- **Ready-to-use ZSTD Parquet** (`30,908` total rows, `1.6 MB` compressed) — compact, columnar, instant analytics.
+- **Ready-to-use ZSTD Parquet** (`21,077` total rows, `1.4 MB` compressed) — compact, columnar, instant analytics.
 - **Instant GitHub preview**: inspect the first 1,000 rows directly in your browser at [`data/sample_1k.csv`](data/sample_1k.csv).
 - **Schema & metadata**: full column definitions and row stats in [`data/schema.json`](data/schema.json).
 
@@ -18,13 +21,13 @@ Full Parquet files are attached to GitHub Release [`v2026.12`](https://github.co
 
 | Dataset File (ZSTD Parquet) | Rows | Size | Direct Download |
 | --- | --- | --- | --- |
-| `synth_generated_subreddit_comments_21k.parquet` | 30,908 | 1.55 MB | [Download Parquet](https://github.com/everyinfra/synthetic-vs-human-reddit-comments/releas |
+| `synth_generated_subreddit_comments_21k.parquet` | 21,077 | 1.38 MB | [Download Parquet](https://github.com/everyinfra/synthetic-vs-human-reddit-comments/releases/download/v2026.12/synth_generated_subreddit_comments_21k.parquet) |
 
 ## Dataset Tables & Compression Summary
 
 | Parquet File | Rows | Size | Key Columns |
 | --- | --- | --- | --- |
-| `synth_generated_subreddit_comments_21k.parquet` | 30,908 | 1.55 MB | subreddit, sub_description, rule_prompt, body, label |
+| `synth_generated_subreddit_comments_21k.parquet` | 21,077 | 1.38 MB | subreddit, sub_description, rule_prompt, body, label |
 
 ## Quick Start
 
@@ -61,17 +64,6 @@ sample = pd.read_csv("data/sample_1k.csv")
 | `label` | `VARCHAR` |
 | `synthetic` | `VARCHAR` |
 | `gen_model` | `VARCHAR` |
-| `column07` | `VARCHAR` |
-| `column08` | `VARCHAR` |
-| `column09` | `VARCHAR` |
-| `column10` | `VARCHAR` |
-| `column11` | `VARCHAR` |
-| `column12` | `VARCHAR` |
-| `column13` | `VARCHAR` |
-| `column14` | `VARCHAR` |
-| `column15` | `VARCHAR` |
-| `column16` | `VARCHAR` |
-| `column17` | `VARCHAR` |
 
 ## Query Live Updates Directly from AI Agents & API
 

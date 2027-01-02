@@ -1,11 +1,11 @@
 {
   "repo": "synthetic-vs-human-reddit-comments",
-  "release": "v2026.12",
+  "release": "v2027.01-rfc4180-fixed",
   "files": [
     {
       "file": "synth_generated_subreddit_comments_21k.parquet",
-      "rows": 30908,
-      "bytes": 1627001,
+      "rows": 21077,
+      "bytes": 1446410,
       "columns": [
         {
           "column": "subreddit",
@@ -33,98 +33,6 @@
         },
         {
           "column": "gen_model",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column07",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column08",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column09",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column10",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column11",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column12",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column13",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column14",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column15",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column16",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column17",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column18",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column19",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column20",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column21",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column22",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column23",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column24",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column25",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column26",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column27",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column28",
-          "type": "VARCHAR"
-        },
-        {
-          "column": "column29",
           "type": "VARCHAR"
         }
       ],
