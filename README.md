@@ -1,6 +1,6 @@
 # Synthetic AI vs. Human Subreddit Comments Detection Dataset
 
-> Labeled corpus of AI-generated and human Reddit comments for LLM detection and social-media authenticity benchmarks — ZSTD Parquet.
+> Labeled corpus of AI-generated Reddit comments across 8 LLMs (`synthetic=1`, rule-compliance `label` 0/1) for synthetic content detection and moderation benchmarks — ZSTD Parquet.
 
 [![Rows](https://img.shields.io/badge/rows-21,077-blue)](#dataset-files)
 [![Format](https://img.shields.io/badge/format-Parquet%20%2B%20CSV-brightgreen)](#quick-start)
